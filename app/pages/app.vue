@@ -1017,7 +1017,7 @@ function handleCardClick(wallet: Wallet) {
   // Stagger checklist steps
   setTimeout(() => {
     // @ts-expect-error
-    secureSteps.value[0]?.active = true;
+    secureSteps.value[0].active = true;
   }, 200);
   setTimeout(() => {
     // @ts-expect-error
@@ -1031,15 +1031,15 @@ function handleCardClick(wallet: Wallet) {
     // @ts-expect-error
     secureSteps.value[1].done = true;
     // @ts-expect-error
-    secureSteps.value[1]?.active = false;
+    secureSteps.value[1].active = false;
     // @ts-expect-error
     secureSteps.value[2].active = true;
   }, 1300);
   setTimeout(() => {
     // @ts-expect-error
-    secureSteps.value[2]?.done = true;
+    secureSteps.value[2].done = true;
     // @ts-expect-error
-    secureSteps.value[2]?.active = false;
+    secureSteps.value[2].active = false;
   }, 1800);
 
   // Open auth modal after 2.2s
